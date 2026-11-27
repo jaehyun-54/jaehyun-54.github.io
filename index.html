@@ -36,6 +36,14 @@
 .filters button{padding:7px 13px;border:1px solid var(--line);border-radius:8px;color:var(--muted);background:var(--paper);font-size:12px;font-weight:650}
 .filters button[aria-pressed="true"]{color:var(--accent);border-color:var(--accent);background:var(--soft)}
 .publication{margin-bottom:14px}
+.publication-authors strong {
+  color: var(--accent);
+  background-color: var(--soft);
+  font-weight: 800;
+  padding: 0.06em 0.28em;
+  border-radius: 0.25em;
+  white-space: nowrap;
+}
 .publication[hidden]{display:none}
 .resume-item{display:flex;align-items:flex-start;gap:22px;border:1px solid var(--line);border-radius:12px;padding:23px;margin-bottom:14px}
 .publication .resume-item{margin-bottom:0}
@@ -174,6 +182,7 @@
 <div class="filters" role="group" aria-label="Filter publications">
 <button type="button" data-filter="all" aria-pressed="true">All</button>
 <button type="button" data-filter="published" aria-pressed="false">Published</button>
+<button type="button" data-filter="accepted" aria-pressed="false">Accepted</button>
 <button type="button" data-filter="review" aria-pressed="false">Under review</button>
 </div>
 <div class="publication" data-status="review">
@@ -207,14 +216,14 @@
   </div>
 </article>
 </div>
-<div class="publication" data-status="review">
+<div class="publication" data-status="accepted">
 <article class="resume-item publication-item">
-  <div class="resume-date">UNDER REVIEW</div>
+  <div class="resume-date">ACCEPTED</div>
   <div class="resume-details">
     <h3>MORPH: MR-Fluid Operated Reconfigurable Programmable Haptic Grip Interface for Bidirectional and Multimodal Grasping Interaction in Telerobotics and XR</h3>
     <p class="publication-authors">Jun Sik Shin, <strong>Jae Hyun Yoon</strong>, Jeong-Hoi Koo, Sangmin Ji, Jaeha Park, Yoon Gi Ku, Yongjun Lee, Jun Hyeok Lee, Minjun Jang, Young-Min Kim<sup>*</sup>, and Tae-Heon Yang<sup>*</sup></p>
     <p class="resume-organization">Sensors and Actuators: A. Physical</p>
-    <p>Under Review</p>
+    <p>Accepted</p>
   </div>
 </article>
 </div>
